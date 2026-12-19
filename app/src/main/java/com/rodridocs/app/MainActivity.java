@@ -66,7 +66,9 @@ public class MainActivity extends Activity {
 
         LinearLayout nav = new LinearLayout(this);
         nav.setOrientation(LinearLayout.HORIZONTAL);
-        nav.addView(button("Chat").setOnClickListener(v -> showChat()));
+        Button chat = button("Chat");
+        chat.setOnClickListener(v -> showChat());
+        nav.addView(chat);
         Button memory = button("Memoria");
         memory.setOnClickListener(v -> showMemory());
         nav.addView(memory);
